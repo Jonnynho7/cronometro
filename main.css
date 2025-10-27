@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inconsolata", monospace;
+}
+
+#timer{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 9vw;
+    max-width: 90%;
+}
+
+@media screen and (min-width: 1400px) {
+    #timer {
+        font-size: 130px; 
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #timer{
+        font-size: 10vw
+    }
+}
